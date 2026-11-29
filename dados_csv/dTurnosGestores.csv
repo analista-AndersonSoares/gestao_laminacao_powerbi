@@ -1,0 +1,4 @@
+﻿id_turno;turno;horario;gestor_turno;coordenador_area;custo_hora_extra_brl
+T1;Turno A (Manhã);06:00 - 14:00;Carlos Mendes;Eng. Marcos Oliveira;2450,00
+T2;Turno B (Tarde);14:00 - 22:00;Fernanda Lima;Eng. Marcos Oliveira;2450,00
+T3;Turno C (Noite);22:00 - 06:00;Ricardo Souza;Eng. Renata Campos;2890,00

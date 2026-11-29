@@ -1,0 +1,277 @@
+﻿id_data;ano;mes_num;mes_nome;ano_mes;mes_ano_curto;ordem_ano_mes;trimestre;dia_semana_num;dia_semana;semana_ano;eh_fim_de_semana;fase_projeto
+2026-05-01;2026;5;Maio;2026-05;Mai/26;1;T2;5;Sexta;18;Não;1. Baseline
+2026-05-02;2026;5;Maio;2026-05;Mai/26;1;T2;6;Sábado;18;Sim;1. Baseline
+2026-05-03;2026;5;Maio;2026-05;Mai/26;1;T2;7;Domingo;18;Sim;1. Baseline
+2026-05-04;2026;5;Maio;2026-05;Mai/26;1;T2;1;Segunda;19;Não;1. Baseline
+2026-05-05;2026;5;Maio;2026-05;Mai/26;1;T2;2;Terça;19;Não;1. Baseline
+2026-05-06;2026;5;Maio;2026-05;Mai/26;1;T2;3;Quarta;19;Não;1. Baseline
+2026-05-07;2026;5;Maio;2026-05;Mai/26;1;T2;4;Quinta;19;Não;1. Baseline
+2026-05-08;2026;5;Maio;2026-05;Mai/26;1;T2;5;Sexta;19;Não;1. Baseline
+2026-05-09;2026;5;Maio;2026-05;Mai/26;1;T2;6;Sábado;19;Sim;1. Baseline
+2026-05-10;2026;5;Maio;2026-05;Mai/26;1;T2;7;Domingo;19;Sim;1. Baseline
+2026-05-11;2026;5;Maio;2026-05;Mai/26;1;T2;1;Segunda;20;Não;1. Baseline
+2026-05-12;2026;5;Maio;2026-05;Mai/26;1;T2;2;Terça;20;Não;1. Baseline
+2026-05-13;2026;5;Maio;2026-05;Mai/26;1;T2;3;Quarta;20;Não;1. Baseline
+2026-05-14;2026;5;Maio;2026-05;Mai/26;1;T2;4;Quinta;20;Não;1. Baseline
+2026-05-15;2026;5;Maio;2026-05;Mai/26;1;T2;5;Sexta;20;Não;1. Baseline
+2026-05-16;2026;5;Maio;2026-05;Mai/26;1;T2;6;Sábado;20;Sim;1. Baseline
+2026-05-17;2026;5;Maio;2026-05;Mai/26;1;T2;7;Domingo;20;Sim;1. Baseline
+2026-05-18;2026;5;Maio;2026-05;Mai/26;1;T2;1;Segunda;21;Não;1. Baseline
+2026-05-19;2026;5;Maio;2026-05;Mai/26;1;T2;2;Terça;21;Não;1. Baseline
+2026-05-20;2026;5;Maio;2026-05;Mai/26;1;T2;3;Quarta;21;Não;1. Baseline
+2026-05-21;2026;5;Maio;2026-05;Mai/26;1;T2;4;Quinta;21;Não;1. Baseline
+2026-05-22;2026;5;Maio;2026-05;Mai/26;1;T2;5;Sexta;21;Não;1. Baseline
+2026-05-23;2026;5;Maio;2026-05;Mai/26;1;T2;6;Sábado;21;Sim;1. Baseline
+2026-05-24;2026;5;Maio;2026-05;Mai/26;1;T2;7;Domingo;21;Sim;1. Baseline
+2026-05-25;2026;5;Maio;2026-05;Mai/26;1;T2;1;Segunda;22;Não;1. Baseline
+2026-05-26;2026;5;Maio;2026-05;Mai/26;1;T2;2;Terça;22;Não;1. Baseline
+2026-05-27;2026;5;Maio;2026-05;Mai/26;1;T2;3;Quarta;22;Não;1. Baseline
+2026-05-28;2026;5;Maio;2026-05;Mai/26;1;T2;4;Quinta;22;Não;1. Baseline
+2026-05-29;2026;5;Maio;2026-05;Mai/26;1;T2;5;Sexta;22;Não;1. Baseline
+2026-05-30;2026;5;Maio;2026-05;Mai/26;1;T2;6;Sábado;22;Sim;1. Baseline
+2026-05-31;2026;5;Maio;2026-05;Mai/26;1;T2;7;Domingo;22;Sim;1. Baseline
+2026-06-01;2026;6;Junho;2026-06;Jun/26;2;T2;1;Segunda;23;Não;1. Baseline
+2026-06-02;2026;6;Junho;2026-06;Jun/26;2;T2;2;Terça;23;Não;1. Baseline
+2026-06-03;2026;6;Junho;2026-06;Jun/26;2;T2;3;Quarta;23;Não;1. Baseline
+2026-06-04;2026;6;Junho;2026-06;Jun/26;2;T2;4;Quinta;23;Não;1. Baseline
+2026-06-05;2026;6;Junho;2026-06;Jun/26;2;T2;5;Sexta;23;Não;1. Baseline
+2026-06-06;2026;6;Junho;2026-06;Jun/26;2;T2;6;Sábado;23;Sim;1. Baseline
+2026-06-07;2026;6;Junho;2026-06;Jun/26;2;T2;7;Domingo;23;Sim;1. Baseline
+2026-06-08;2026;6;Junho;2026-06;Jun/26;2;T2;1;Segunda;24;Não;1. Baseline
+2026-06-09;2026;6;Junho;2026-06;Jun/26;2;T2;2;Terça;24;Não;1. Baseline
+2026-06-10;2026;6;Junho;2026-06;Jun/26;2;T2;3;Quarta;24;Não;1. Baseline
+2026-06-11;2026;6;Junho;2026-06;Jun/26;2;T2;4;Quinta;24;Não;1. Baseline
+2026-06-12;2026;6;Junho;2026-06;Jun/26;2;T2;5;Sexta;24;Não;1. Baseline
+2026-06-13;2026;6;Junho;2026-06;Jun/26;2;T2;6;Sábado;24;Sim;1. Baseline
+2026-06-14;2026;6;Junho;2026-06;Jun/26;2;T2;7;Domingo;24;Sim;1. Baseline
+2026-06-15;2026;6;Junho;2026-06;Jun/26;2;T2;1;Segunda;25;Não;1. Baseline
+2026-06-16;2026;6;Junho;2026-06;Jun/26;2;T2;2;Terça;25;Não;1. Baseline
+2026-06-17;2026;6;Junho;2026-06;Jun/26;2;T2;3;Quarta;25;Não;1. Baseline
+2026-06-18;2026;6;Junho;2026-06;Jun/26;2;T2;4;Quinta;25;Não;1. Baseline
+2026-06-19;2026;6;Junho;2026-06;Jun/26;2;T2;5;Sexta;25;Não;1. Baseline
+2026-06-20;2026;6;Junho;2026-06;Jun/26;2;T2;6;Sábado;25;Sim;1. Baseline
+2026-06-21;2026;6;Junho;2026-06;Jun/26;2;T2;7;Domingo;25;Sim;1. Baseline
+2026-06-22;2026;6;Junho;2026-06;Jun/26;2;T2;1;Segunda;26;Não;1. Baseline
+2026-06-23;2026;6;Junho;2026-06;Jun/26;2;T2;2;Terça;26;Não;1. Baseline
+2026-06-24;2026;6;Junho;2026-06;Jun/26;2;T2;3;Quarta;26;Não;1. Baseline
+2026-06-25;2026;6;Junho;2026-06;Jun/26;2;T2;4;Quinta;26;Não;1. Baseline
+2026-06-26;2026;6;Junho;2026-06;Jun/26;2;T2;5;Sexta;26;Não;1. Baseline
+2026-06-27;2026;6;Junho;2026-06;Jun/26;2;T2;6;Sábado;26;Sim;1. Baseline
+2026-06-28;2026;6;Junho;2026-06;Jun/26;2;T2;7;Domingo;26;Sim;1. Baseline
+2026-06-29;2026;6;Junho;2026-06;Jun/26;2;T2;1;Segunda;27;Não;1. Baseline
+2026-06-30;2026;6;Junho;2026-06;Jun/26;2;T2;2;Terça;27;Não;1. Baseline
+2026-07-01;2026;7;Julho;2026-07;Jul/26;3;T3;3;Quarta;27;Não;1. Baseline
+2026-07-02;2026;7;Julho;2026-07;Jul/26;3;T3;4;Quinta;27;Não;1. Baseline
+2026-07-03;2026;7;Julho;2026-07;Jul/26;3;T3;5;Sexta;27;Não;1. Baseline
+2026-07-04;2026;7;Julho;2026-07;Jul/26;3;T3;6;Sábado;27;Sim;1. Baseline
+2026-07-05;2026;7;Julho;2026-07;Jul/26;3;T3;7;Domingo;27;Sim;1. Baseline
+2026-07-06;2026;7;Julho;2026-07;Jul/26;3;T3;1;Segunda;28;Não;1. Baseline
+2026-07-07;2026;7;Julho;2026-07;Jul/26;3;T3;2;Terça;28;Não;1. Baseline
+2026-07-08;2026;7;Julho;2026-07;Jul/26;3;T3;3;Quarta;28;Não;1. Baseline
+2026-07-09;2026;7;Julho;2026-07;Jul/26;3;T3;4;Quinta;28;Não;1. Baseline
+2026-07-10;2026;7;Julho;2026-07;Jul/26;3;T3;5;Sexta;28;Não;1. Baseline
+2026-07-11;2026;7;Julho;2026-07;Jul/26;3;T3;6;Sábado;28;Sim;1. Baseline
+2026-07-12;2026;7;Julho;2026-07;Jul/26;3;T3;7;Domingo;28;Sim;1. Baseline
+2026-07-13;2026;7;Julho;2026-07;Jul/26;3;T3;1;Segunda;29;Não;1. Baseline
+2026-07-14;2026;7;Julho;2026-07;Jul/26;3;T3;2;Terça;29;Não;1. Baseline
+2026-07-15;2026;7;Julho;2026-07;Jul/26;3;T3;3;Quarta;29;Não;1. Baseline
+2026-07-16;2026;7;Julho;2026-07;Jul/26;3;T3;4;Quinta;29;Não;1. Baseline
+2026-07-17;2026;7;Julho;2026-07;Jul/26;3;T3;5;Sexta;29;Não;1. Baseline
+2026-07-18;2026;7;Julho;2026-07;Jul/26;3;T3;6;Sábado;29;Sim;1. Baseline
+2026-07-19;2026;7;Julho;2026-07;Jul/26;3;T3;7;Domingo;29;Sim;1. Baseline
+2026-07-20;2026;7;Julho;2026-07;Jul/26;3;T3;1;Segunda;30;Não;1. Baseline
+2026-07-21;2026;7;Julho;2026-07;Jul/26;3;T3;2;Terça;30;Não;1. Baseline
+2026-07-22;2026;7;Julho;2026-07;Jul/26;3;T3;3;Quarta;30;Não;1. Baseline
+2026-07-23;2026;7;Julho;2026-07;Jul/26;3;T3;4;Quinta;30;Não;1. Baseline
+2026-07-24;2026;7;Julho;2026-07;Jul/26;3;T3;5;Sexta;30;Não;1. Baseline
+2026-07-25;2026;7;Julho;2026-07;Jul/26;3;T3;6;Sábado;30;Sim;1. Baseline
+2026-07-26;2026;7;Julho;2026-07;Jul/26;3;T3;7;Domingo;30;Sim;1. Baseline
+2026-07-27;2026;7;Julho;2026-07;Jul/26;3;T3;1;Segunda;31;Não;1. Baseline
+2026-07-28;2026;7;Julho;2026-07;Jul/26;3;T3;2;Terça;31;Não;1. Baseline
+2026-07-29;2026;7;Julho;2026-07;Jul/26;3;T3;3;Quarta;31;Não;1. Baseline
+2026-07-30;2026;7;Julho;2026-07;Jul/26;3;T3;4;Quinta;31;Não;1. Baseline
+2026-07-31;2026;7;Julho;2026-07;Jul/26;3;T3;5;Sexta;31;Não;1. Baseline
+2026-08-01;2026;8;Agosto;2026-08;Ago/26;4;T3;6;Sábado;31;Sim;1. Baseline
+2026-08-02;2026;8;Agosto;2026-08;Ago/26;4;T3;7;Domingo;31;Sim;1. Baseline
+2026-08-03;2026;8;Agosto;2026-08;Ago/26;4;T3;1;Segunda;32;Não;1. Baseline
+2026-08-04;2026;8;Agosto;2026-08;Ago/26;4;T3;2;Terça;32;Não;1. Baseline
+2026-08-05;2026;8;Agosto;2026-08;Ago/26;4;T3;3;Quarta;32;Não;1. Baseline
+2026-08-06;2026;8;Agosto;2026-08;Ago/26;4;T3;4;Quinta;32;Não;1. Baseline
+2026-08-07;2026;8;Agosto;2026-08;Ago/26;4;T3;5;Sexta;32;Não;1. Baseline
+2026-08-08;2026;8;Agosto;2026-08;Ago/26;4;T3;6;Sábado;32;Sim;1. Baseline
+2026-08-09;2026;8;Agosto;2026-08;Ago/26;4;T3;7;Domingo;32;Sim;1. Baseline
+2026-08-10;2026;8;Agosto;2026-08;Ago/26;4;T3;1;Segunda;33;Não;1. Baseline
+2026-08-11;2026;8;Agosto;2026-08;Ago/26;4;T3;2;Terça;33;Não;1. Baseline
+2026-08-12;2026;8;Agosto;2026-08;Ago/26;4;T3;3;Quarta;33;Não;1. Baseline
+2026-08-13;2026;8;Agosto;2026-08;Ago/26;4;T3;4;Quinta;33;Não;1. Baseline
+2026-08-14;2026;8;Agosto;2026-08;Ago/26;4;T3;5;Sexta;33;Não;1. Baseline
+2026-08-15;2026;8;Agosto;2026-08;Ago/26;4;T3;6;Sábado;33;Sim;1. Baseline
+2026-08-16;2026;8;Agosto;2026-08;Ago/26;4;T3;7;Domingo;33;Sim;1. Baseline
+2026-08-17;2026;8;Agosto;2026-08;Ago/26;4;T3;1;Segunda;34;Não;1. Baseline
+2026-08-18;2026;8;Agosto;2026-08;Ago/26;4;T3;2;Terça;34;Não;1. Baseline
+2026-08-19;2026;8;Agosto;2026-08;Ago/26;4;T3;3;Quarta;34;Não;1. Baseline
+2026-08-20;2026;8;Agosto;2026-08;Ago/26;4;T3;4;Quinta;34;Não;1. Baseline
+2026-08-21;2026;8;Agosto;2026-08;Ago/26;4;T3;5;Sexta;34;Não;1. Baseline
+2026-08-22;2026;8;Agosto;2026-08;Ago/26;4;T3;6;Sábado;34;Sim;1. Baseline
+2026-08-23;2026;8;Agosto;2026-08;Ago/26;4;T3;7;Domingo;34;Sim;1. Baseline
+2026-08-24;2026;8;Agosto;2026-08;Ago/26;4;T3;1;Segunda;35;Não;1. Baseline
+2026-08-25;2026;8;Agosto;2026-08;Ago/26;4;T3;2;Terça;35;Não;1. Baseline
+2026-08-26;2026;8;Agosto;2026-08;Ago/26;4;T3;3;Quarta;35;Não;1. Baseline
+2026-08-27;2026;8;Agosto;2026-08;Ago/26;4;T3;4;Quinta;35;Não;1. Baseline
+2026-08-28;2026;8;Agosto;2026-08;Ago/26;4;T3;5;Sexta;35;Não;1. Baseline
+2026-08-29;2026;8;Agosto;2026-08;Ago/26;4;T3;6;Sábado;35;Sim;1. Baseline
+2026-08-30;2026;8;Agosto;2026-08;Ago/26;4;T3;7;Domingo;35;Sim;1. Baseline
+2026-08-31;2026;8;Agosto;2026-08;Ago/26;4;T3;1;Segunda;36;Não;1. Baseline
+2026-09-01;2026;9;Setembro;2026-09;Set/26;5;T3;2;Terça;36;Não;1. Baseline
+2026-09-02;2026;9;Setembro;2026-09;Set/26;5;T3;3;Quarta;36;Não;1. Baseline
+2026-09-03;2026;9;Setembro;2026-09;Set/26;5;T3;4;Quinta;36;Não;1. Baseline
+2026-09-04;2026;9;Setembro;2026-09;Set/26;5;T3;5;Sexta;36;Não;1. Baseline
+2026-09-05;2026;9;Setembro;2026-09;Set/26;5;T3;6;Sábado;36;Sim;1. Baseline
+2026-09-06;2026;9;Setembro;2026-09;Set/26;5;T3;7;Domingo;36;Sim;1. Baseline
+2026-09-07;2026;9;Setembro;2026-09;Set/26;5;T3;1;Segunda;37;Não;1. Baseline
+2026-09-08;2026;9;Setembro;2026-09;Set/26;5;T3;2;Terça;37;Não;1. Baseline
+2026-09-09;2026;9;Setembro;2026-09;Set/26;5;T3;3;Quarta;37;Não;1. Baseline
+2026-09-10;2026;9;Setembro;2026-09;Set/26;5;T3;4;Quinta;37;Não;1. Baseline
+2026-09-11;2026;9;Setembro;2026-09;Set/26;5;T3;5;Sexta;37;Não;1. Baseline
+2026-09-12;2026;9;Setembro;2026-09;Set/26;5;T3;6;Sábado;37;Sim;1. Baseline
+2026-09-13;2026;9;Setembro;2026-09;Set/26;5;T3;7;Domingo;37;Sim;1. Baseline
+2026-09-14;2026;9;Setembro;2026-09;Set/26;5;T3;1;Segunda;38;Não;1. Baseline
+2026-09-15;2026;9;Setembro;2026-09;Set/26;5;T3;2;Terça;38;Não;1. Baseline
+2026-09-16;2026;9;Setembro;2026-09;Set/26;5;T3;3;Quarta;38;Não;1. Baseline
+2026-09-17;2026;9;Setembro;2026-09;Set/26;5;T3;4;Quinta;38;Não;1. Baseline
+2026-09-18;2026;9;Setembro;2026-09;Set/26;5;T3;5;Sexta;38;Não;1. Baseline
+2026-09-19;2026;9;Setembro;2026-09;Set/26;5;T3;6;Sábado;38;Sim;1. Baseline
+2026-09-20;2026;9;Setembro;2026-09;Set/26;5;T3;7;Domingo;38;Sim;1. Baseline
+2026-09-21;2026;9;Setembro;2026-09;Set/26;5;T3;1;Segunda;39;Não;1. Baseline
+2026-09-22;2026;9;Setembro;2026-09;Set/26;5;T3;2;Terça;39;Não;1. Baseline
+2026-09-23;2026;9;Setembro;2026-09;Set/26;5;T3;3;Quarta;39;Não;1. Baseline
+2026-09-24;2026;9;Setembro;2026-09;Set/26;5;T3;4;Quinta;39;Não;1. Baseline
+2026-09-25;2026;9;Setembro;2026-09;Set/26;5;T3;5;Sexta;39;Não;1. Baseline
+2026-09-26;2026;9;Setembro;2026-09;Set/26;5;T3;6;Sábado;39;Sim;1. Baseline
+2026-09-27;2026;9;Setembro;2026-09;Set/26;5;T3;7;Domingo;39;Sim;1. Baseline
+2026-09-28;2026;9;Setembro;2026-09;Set/26;5;T3;1;Segunda;40;Não;1. Baseline
+2026-09-29;2026;9;Setembro;2026-09;Set/26;5;T3;2;Terça;40;Não;1. Baseline
+2026-09-30;2026;9;Setembro;2026-09;Set/26;5;T3;3;Quarta;40;Não;1. Baseline
+2026-10-01;2026;10;Outubro;2026-10;Out/26;6;T4;4;Quinta;40;Não;2. Implantação SGL
+2026-10-02;2026;10;Outubro;2026-10;Out/26;6;T4;5;Sexta;40;Não;2. Implantação SGL
+2026-10-03;2026;10;Outubro;2026-10;Out/26;6;T4;6;Sábado;40;Sim;2. Implantação SGL
+2026-10-04;2026;10;Outubro;2026-10;Out/26;6;T4;7;Domingo;40;Sim;2. Implantação SGL
+2026-10-05;2026;10;Outubro;2026-10;Out/26;6;T4;1;Segunda;41;Não;2. Implantação SGL
+2026-10-06;2026;10;Outubro;2026-10;Out/26;6;T4;2;Terça;41;Não;2. Implantação SGL
+2026-10-07;2026;10;Outubro;2026-10;Out/26;6;T4;3;Quarta;41;Não;2. Implantação SGL
+2026-10-08;2026;10;Outubro;2026-10;Out/26;6;T4;4;Quinta;41;Não;2. Implantação SGL
+2026-10-09;2026;10;Outubro;2026-10;Out/26;6;T4;5;Sexta;41;Não;2. Implantação SGL
+2026-10-10;2026;10;Outubro;2026-10;Out/26;6;T4;6;Sábado;41;Sim;2. Implantação SGL
+2026-10-11;2026;10;Outubro;2026-10;Out/26;6;T4;7;Domingo;41;Sim;2. Implantação SGL
+2026-10-12;2026;10;Outubro;2026-10;Out/26;6;T4;1;Segunda;42;Não;2. Implantação SGL
+2026-10-13;2026;10;Outubro;2026-10;Out/26;6;T4;2;Terça;42;Não;2. Implantação SGL
+2026-10-14;2026;10;Outubro;2026-10;Out/26;6;T4;3;Quarta;42;Não;2. Implantação SGL
+2026-10-15;2026;10;Outubro;2026-10;Out/26;6;T4;4;Quinta;42;Não;2. Implantação SGL
+2026-10-16;2026;10;Outubro;2026-10;Out/26;6;T4;5;Sexta;42;Não;2. Implantação SGL
+2026-10-17;2026;10;Outubro;2026-10;Out/26;6;T4;6;Sábado;42;Sim;2. Implantação SGL
+2026-10-18;2026;10;Outubro;2026-10;Out/26;6;T4;7;Domingo;42;Sim;2. Implantação SGL
+2026-10-19;2026;10;Outubro;2026-10;Out/26;6;T4;1;Segunda;43;Não;2. Implantação SGL
+2026-10-20;2026;10;Outubro;2026-10;Out/26;6;T4;2;Terça;43;Não;2. Implantação SGL
+2026-10-21;2026;10;Outubro;2026-10;Out/26;6;T4;3;Quarta;43;Não;2. Implantação SGL
+2026-10-22;2026;10;Outubro;2026-10;Out/26;6;T4;4;Quinta;43;Não;2. Implantação SGL
+2026-10-23;2026;10;Outubro;2026-10;Out/26;6;T4;5;Sexta;43;Não;2. Implantação SGL
+2026-10-24;2026;10;Outubro;2026-10;Out/26;6;T4;6;Sábado;43;Sim;2. Implantação SGL
+2026-10-25;2026;10;Outubro;2026-10;Out/26;6;T4;7;Domingo;43;Sim;2. Implantação SGL
+2026-10-26;2026;10;Outubro;2026-10;Out/26;6;T4;1;Segunda;44;Não;2. Implantação SGL
+2026-10-27;2026;10;Outubro;2026-10;Out/26;6;T4;2;Terça;44;Não;2. Implantação SGL
+2026-10-28;2026;10;Outubro;2026-10;Out/26;6;T4;3;Quarta;44;Não;2. Implantação SGL
+2026-10-29;2026;10;Outubro;2026-10;Out/26;6;T4;4;Quinta;44;Não;2. Implantação SGL
+2026-10-30;2026;10;Outubro;2026-10;Out/26;6;T4;5;Sexta;44;Não;2. Implantação SGL
+2026-10-31;2026;10;Outubro;2026-10;Out/26;6;T4;6;Sábado;44;Sim;2. Implantação SGL
+2026-11-01;2026;11;Novembro;2026-11;Nov/26;7;T4;7;Domingo;44;Sim;3. Pós-Melhoria
+2026-11-02;2026;11;Novembro;2026-11;Nov/26;7;T4;1;Segunda;45;Não;3. Pós-Melhoria
+2026-11-03;2026;11;Novembro;2026-11;Nov/26;7;T4;2;Terça;45;Não;3. Pós-Melhoria
+2026-11-04;2026;11;Novembro;2026-11;Nov/26;7;T4;3;Quarta;45;Não;3. Pós-Melhoria
+2026-11-05;2026;11;Novembro;2026-11;Nov/26;7;T4;4;Quinta;45;Não;3. Pós-Melhoria
+2026-11-06;2026;11;Novembro;2026-11;Nov/26;7;T4;5;Sexta;45;Não;3. Pós-Melhoria
+2026-11-07;2026;11;Novembro;2026-11;Nov/26;7;T4;6;Sábado;45;Sim;3. Pós-Melhoria
+2026-11-08;2026;11;Novembro;2026-11;Nov/26;7;T4;7;Domingo;45;Sim;3. Pós-Melhoria
+2026-11-09;2026;11;Novembro;2026-11;Nov/26;7;T4;1;Segunda;46;Não;3. Pós-Melhoria
+2026-11-10;2026;11;Novembro;2026-11;Nov/26;7;T4;2;Terça;46;Não;3. Pós-Melhoria
+2026-11-11;2026;11;Novembro;2026-11;Nov/26;7;T4;3;Quarta;46;Não;3. Pós-Melhoria
+2026-11-12;2026;11;Novembro;2026-11;Nov/26;7;T4;4;Quinta;46;Não;3. Pós-Melhoria
+2026-11-13;2026;11;Novembro;2026-11;Nov/26;7;T4;5;Sexta;46;Não;3. Pós-Melhoria
+2026-11-14;2026;11;Novembro;2026-11;Nov/26;7;T4;6;Sábado;46;Sim;3. Pós-Melhoria
+2026-11-15;2026;11;Novembro;2026-11;Nov/26;7;T4;7;Domingo;46;Sim;3. Pós-Melhoria
+2026-11-16;2026;11;Novembro;2026-11;Nov/26;7;T4;1;Segunda;47;Não;3. Pós-Melhoria
+2026-11-17;2026;11;Novembro;2026-11;Nov/26;7;T4;2;Terça;47;Não;3. Pós-Melhoria
+2026-11-18;2026;11;Novembro;2026-11;Nov/26;7;T4;3;Quarta;47;Não;3. Pós-Melhoria
+2026-11-19;2026;11;Novembro;2026-11;Nov/26;7;T4;4;Quinta;47;Não;3. Pós-Melhoria
+2026-11-20;2026;11;Novembro;2026-11;Nov/26;7;T4;5;Sexta;47;Não;3. Pós-Melhoria
+2026-11-21;2026;11;Novembro;2026-11;Nov/26;7;T4;6;Sábado;47;Sim;3. Pós-Melhoria
+2026-11-22;2026;11;Novembro;2026-11;Nov/26;7;T4;7;Domingo;47;Sim;3. Pós-Melhoria
+2026-11-23;2026;11;Novembro;2026-11;Nov/26;7;T4;1;Segunda;48;Não;3. Pós-Melhoria
+2026-11-24;2026;11;Novembro;2026-11;Nov/26;7;T4;2;Terça;48;Não;3. Pós-Melhoria
+2026-11-25;2026;11;Novembro;2026-11;Nov/26;7;T4;3;Quarta;48;Não;3. Pós-Melhoria
+2026-11-26;2026;11;Novembro;2026-11;Nov/26;7;T4;4;Quinta;48;Não;3. Pós-Melhoria
+2026-11-27;2026;11;Novembro;2026-11;Nov/26;7;T4;5;Sexta;48;Não;3. Pós-Melhoria
+2026-11-28;2026;11;Novembro;2026-11;Nov/26;7;T4;6;Sábado;48;Sim;3. Pós-Melhoria
+2026-11-29;2026;11;Novembro;2026-11;Nov/26;7;T4;7;Domingo;48;Sim;3. Pós-Melhoria
+2026-11-30;2026;11;Novembro;2026-11;Nov/26;7;T4;1;Segunda;49;Não;3. Pós-Melhoria
+2026-12-01;2026;12;Dezembro;2026-12;Dez/26;8;T4;2;Terça;49;Não;3. Pós-Melhoria
+2026-12-02;2026;12;Dezembro;2026-12;Dez/26;8;T4;3;Quarta;49;Não;3. Pós-Melhoria
+2026-12-03;2026;12;Dezembro;2026-12;Dez/26;8;T4;4;Quinta;49;Não;3. Pós-Melhoria
+2026-12-04;2026;12;Dezembro;2026-12;Dez/26;8;T4;5;Sexta;49;Não;3. Pós-Melhoria
+2026-12-05;2026;12;Dezembro;2026-12;Dez/26;8;T4;6;Sábado;49;Sim;3. Pós-Melhoria
+2026-12-06;2026;12;Dezembro;2026-12;Dez/26;8;T4;7;Domingo;49;Sim;3. Pós-Melhoria
+2026-12-07;2026;12;Dezembro;2026-12;Dez/26;8;T4;1;Segunda;50;Não;3. Pós-Melhoria
+2026-12-08;2026;12;Dezembro;2026-12;Dez/26;8;T4;2;Terça;50;Não;3. Pós-Melhoria
+2026-12-09;2026;12;Dezembro;2026-12;Dez/26;8;T4;3;Quarta;50;Não;3. Pós-Melhoria
+2026-12-10;2026;12;Dezembro;2026-12;Dez/26;8;T4;4;Quinta;50;Não;3. Pós-Melhoria
+2026-12-11;2026;12;Dezembro;2026-12;Dez/26;8;T4;5;Sexta;50;Não;3. Pós-Melhoria
+2026-12-12;2026;12;Dezembro;2026-12;Dez/26;8;T4;6;Sábado;50;Sim;3. Pós-Melhoria
+2026-12-13;2026;12;Dezembro;2026-12;Dez/26;8;T4;7;Domingo;50;Sim;3. Pós-Melhoria
+2026-12-14;2026;12;Dezembro;2026-12;Dez/26;8;T4;1;Segunda;51;Não;3. Pós-Melhoria
+2026-12-15;2026;12;Dezembro;2026-12;Dez/26;8;T4;2;Terça;51;Não;3. Pós-Melhoria
+2026-12-16;2026;12;Dezembro;2026-12;Dez/26;8;T4;3;Quarta;51;Não;3. Pós-Melhoria
+2026-12-17;2026;12;Dezembro;2026-12;Dez/26;8;T4;4;Quinta;51;Não;3. Pós-Melhoria
+2026-12-18;2026;12;Dezembro;2026-12;Dez/26;8;T4;5;Sexta;51;Não;3. Pós-Melhoria
+2026-12-19;2026;12;Dezembro;2026-12;Dez/26;8;T4;6;Sábado;51;Sim;3. Pós-Melhoria
+2026-12-20;2026;12;Dezembro;2026-12;Dez/26;8;T4;7;Domingo;51;Sim;3. Pós-Melhoria
+2026-12-21;2026;12;Dezembro;2026-12;Dez/26;8;T4;1;Segunda;52;Não;3. Pós-Melhoria
+2026-12-22;2026;12;Dezembro;2026-12;Dez/26;8;T4;2;Terça;52;Não;3. Pós-Melhoria
+2026-12-23;2026;12;Dezembro;2026-12;Dez/26;8;T4;3;Quarta;52;Não;3. Pós-Melhoria
+2026-12-24;2026;12;Dezembro;2026-12;Dez/26;8;T4;4;Quinta;52;Não;3. Pós-Melhoria
+2026-12-25;2026;12;Dezembro;2026-12;Dez/26;8;T4;5;Sexta;52;Não;3. Pós-Melhoria
+2026-12-26;2026;12;Dezembro;2026-12;Dez/26;8;T4;6;Sábado;52;Sim;3. Pós-Melhoria
+2026-12-27;2026;12;Dezembro;2026-12;Dez/26;8;T4;7;Domingo;52;Sim;3. Pós-Melhoria
+2026-12-28;2026;12;Dezembro;2026-12;Dez/26;8;T4;1;Segunda;53;Não;3. Pós-Melhoria
+2026-12-29;2026;12;Dezembro;2026-12;Dez/26;8;T4;2;Terça;53;Não;3. Pós-Melhoria
+2026-12-30;2026;12;Dezembro;2026-12;Dez/26;8;T4;3;Quarta;53;Não;3. Pós-Melhoria
+2026-12-31;2026;12;Dezembro;2026-12;Dez/26;8;T4;4;Quinta;53;Não;3. Pós-Melhoria
+2027-01-01;2027;1;Janeiro;2027-01;Jan/27;9;T1;5;Sexta;53;Não;3. Pós-Melhoria
+2027-01-02;2027;1;Janeiro;2027-01;Jan/27;9;T1;6;Sábado;53;Sim;3. Pós-Melhoria
+2027-01-03;2027;1;Janeiro;2027-01;Jan/27;9;T1;7;Domingo;53;Sim;3. Pós-Melhoria
+2027-01-04;2027;1;Janeiro;2027-01;Jan/27;9;T1;1;Segunda;1;Não;3. Pós-Melhoria
+2027-01-05;2027;1;Janeiro;2027-01;Jan/27;9;T1;2;Terça;1;Não;3. Pós-Melhoria
+2027-01-06;2027;1;Janeiro;2027-01;Jan/27;9;T1;3;Quarta;1;Não;3. Pós-Melhoria
+2027-01-07;2027;1;Janeiro;2027-01;Jan/27;9;T1;4;Quinta;1;Não;3. Pós-Melhoria
+2027-01-08;2027;1;Janeiro;2027-01;Jan/27;9;T1;5;Sexta;1;Não;3. Pós-Melhoria
+2027-01-09;2027;1;Janeiro;2027-01;Jan/27;9;T1;6;Sábado;1;Sim;3. Pós-Melhoria
+2027-01-10;2027;1;Janeiro;2027-01;Jan/27;9;T1;7;Domingo;1;Sim;3. Pós-Melhoria
+2027-01-11;2027;1;Janeiro;2027-01;Jan/27;9;T1;1;Segunda;2;Não;3. Pós-Melhoria
+2027-01-12;2027;1;Janeiro;2027-01;Jan/27;9;T1;2;Terça;2;Não;3. Pós-Melhoria
+2027-01-13;2027;1;Janeiro;2027-01;Jan/27;9;T1;3;Quarta;2;Não;3. Pós-Melhoria
+2027-01-14;2027;1;Janeiro;2027-01;Jan/27;9;T1;4;Quinta;2;Não;3. Pós-Melhoria
+2027-01-15;2027;1;Janeiro;2027-01;Jan/27;9;T1;5;Sexta;2;Não;3. Pós-Melhoria
+2027-01-16;2027;1;Janeiro;2027-01;Jan/27;9;T1;6;Sábado;2;Sim;3. Pós-Melhoria
+2027-01-17;2027;1;Janeiro;2027-01;Jan/27;9;T1;7;Domingo;2;Sim;3. Pós-Melhoria
+2027-01-18;2027;1;Janeiro;2027-01;Jan/27;9;T1;1;Segunda;3;Não;3. Pós-Melhoria
+2027-01-19;2027;1;Janeiro;2027-01;Jan/27;9;T1;2;Terça;3;Não;3. Pós-Melhoria
+2027-01-20;2027;1;Janeiro;2027-01;Jan/27;9;T1;3;Quarta;3;Não;3. Pós-Melhoria
+2027-01-21;2027;1;Janeiro;2027-01;Jan/27;9;T1;4;Quinta;3;Não;3. Pós-Melhoria
+2027-01-22;2027;1;Janeiro;2027-01;Jan/27;9;T1;5;Sexta;3;Não;3. Pós-Melhoria
+2027-01-23;2027;1;Janeiro;2027-01;Jan/27;9;T1;6;Sábado;3;Sim;3. Pós-Melhoria
+2027-01-24;2027;1;Janeiro;2027-01;Jan/27;9;T1;7;Domingo;3;Sim;3. Pós-Melhoria
+2027-01-25;2027;1;Janeiro;2027-01;Jan/27;9;T1;1;Segunda;4;Não;3. Pós-Melhoria
+2027-01-26;2027;1;Janeiro;2027-01;Jan/27;9;T1;2;Terça;4;Não;3. Pós-Melhoria
+2027-01-27;2027;1;Janeiro;2027-01;Jan/27;9;T1;3;Quarta;4;Não;3. Pós-Melhoria
+2027-01-28;2027;1;Janeiro;2027-01;Jan/27;9;T1;4;Quinta;4;Não;3. Pós-Melhoria
+2027-01-29;2027;1;Janeiro;2027-01;Jan/27;9;T1;5;Sexta;4;Não;3. Pós-Melhoria
+2027-01-30;2027;1;Janeiro;2027-01;Jan/27;9;T1;6;Sábado;4;Sim;3. Pós-Melhoria
+2027-01-31;2027;1;Janeiro;2027-01;Jan/27;9;T1;7;Domingo;4;Sim;3. Pós-Melhoria

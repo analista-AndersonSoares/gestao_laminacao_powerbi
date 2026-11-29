@@ -1,0 +1,5 @@
+﻿id_produto;codigo_bitola;nome_produto;familia_aco;taxa_ideal_t_h;custo_ton_refugo_brl;margem_contribuicao_ton_brl
+PRD_01;CA50-10.0;Vergalhão CA-50 10,0 mm;Vergalhão Nervurado;68,0;2150,00;890,00
+PRD_02;CA50-12.5;Vergalhão CA-50 12,5 mm;Vergalhão Nervurado;75,0;2100,00;920,00
+PRD_03;CA60-5.0;Vergalhão CA-60 5,0 mm;Rolo / Trefilado;54,0;2380,00;1050,00
+PRD_04;FM-6.35;Fio-Máquina SAE 1008 6,35 mm;Fio-Máquina;62,0;2490,00;1140,00

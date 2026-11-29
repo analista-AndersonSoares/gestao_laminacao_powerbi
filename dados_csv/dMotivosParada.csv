@@ -1,0 +1,8 @@
+﻿id_motivo;motivo_parada;categoria_oee;eh_planejada;origem_responsavel
+M01;Preventiva Curta / DDS / Refeição;Planejada;Sim;PCM / Operação
+M02;Troca de Bitola / Cilindros e Guias (Setup);Disponibilidade - Setup;Não;Operação Laminação
+M03;Cobble / Engaiolamento na Linha;Disponibilidade - Operacional;Não;Operação Laminação
+M04;Falha Mecânica (Gaiolas / Redutor / Tesoura);Disponibilidade - Quebra;Não;Manutenção Mecânica
+M05;Falha Elétrica / Automação (Pirômetro / Drives);Disponibilidade - Quebra;Não;Manutenção Elétrica
+M06;Atraso ou Baixa Temp. de Tarugo (Forno/Aciaria);Disponibilidade - Logística/Forno;Não;Forno / Aciaria
+M07;Ajuste Dimensional / Calibração de Guia;Disponibilidade - Qualidade;Não;Qualidade / Operação

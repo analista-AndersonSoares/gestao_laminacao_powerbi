@@ -1,0 +1,6 @@
+﻿id_equipamento;equipamento;area_laminacao;criticidade
+EQ_01;Forno de Reaquecimento;Área Quente - Forno;Alta
+EQ_02;Trem Desbastador;Trem de Laminação;Crítica
+EQ_03;Trem Intermediário e Acabador;Trem de Laminação;Crítica
+EQ_04;Tesoura Rotativa e Bloco Thermex;Resfriamento Primário;Alta
+EQ_05;Leito de Resfriamento e Empacotamento;Acabamento e Expedição;Média
