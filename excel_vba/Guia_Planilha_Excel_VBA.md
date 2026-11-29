@@ -1,26 +1,24 @@
-# Guia da Planilha Automatizada (Excel + VBA) — Controles Internos SGL / Laminação
+# Guia da Planilha Automatizada (Excel + VBA) — Controles Internos de Rotina & Laminação
 
-Este guia explica como montar ou demonstrar na entrevista a **ponte Excel + VBA ➔ Power BI**, cobrindo exatamente o requisito obrigatório da vaga de **Analista de Gestão Jr — Laminação (Grupo SIMEC)**:
-
-> *"Habilidade com Excel + VBA e PowerBI... desenvolvimento de planilhas automatizadas com VBA (Excel + Macros) para apoiar controles internos, como apontamentos, auditorias, planos de ação e checklists, integração de dados entre sistemas (ex: exportação/importação automatizada de relatórios)"*
+Este guia documenta a arquitetura da **ponte de integração Excel + VBA ➔ Power BI**, utilizada para padronizar apontamentos internos de gestão da rotina (auditorias 5S, ritos diários e planos de ação FCA) e alimentar automaticamente o modelo analítico.
 
 ---
 
-## 1. Estrutura da Pasta de Trabalho (`Controle_Rotinas_SGL_SIMEC.xlsm`)
+## 1. Estrutura da Pasta de Trabalho (`Controle_Rotinas_SGL_Laminacao.xlsm`)
 
-Crie um arquivo Excel Habilitado para Macros (`.xlsm`) dentro da pasta `excel_vba/` com **3 abas simples**:
+Crie um arquivo Excel Habilitado para Macros (`.xlsm`) dentro da pasta `excel_vba/` com **3 abas**:
 
-| Aba | Papel no Processo da Laminação | Colunas / Estrutura |
+| Aba | Papel no Controle de Processos | Colunas / Estrutura |
 | :--- | :--- | :--- |
-| **`Form_Controle`** | Tela amigável usada pelos Supervisores/Analista nas reuniões de rotina para abrir um novo **FCA (Fato-Causa-Ação)** | Células `C5:C14` com validação de dados (listas suspensas para Turno `T1/T2/T3`, Equipamento `EQ_01..EQ_05` e Motivo `M02..M07`) + 3 Botões ligados às macros |
-| **`Base_Planos_FCA`** | Banco interno dos Planos de Ação (SGL/SGI) | Importe os dados iniciais de `../dados_csv/fPlanos_Acao_FCA.csv` (`A1:O21`) |
-| **`Base_Rotinas_5S`** | Registro semanal de Auditoria 5S e Agenda dos Gestores (Reuniões de Turno, Diárias e Semanais) | Importe os dados iniciais de `../dados_csv/fRotinas_SGL_5S.csv` |
+| **`Form_Controle`** | Interface padronizada usada nas reuniões operacionais para registrar novos **FCAs (Fato-Causa-Ação)** sem erros de digitação | Células `C5:C14` com validação de dados (listas suspensas para Turno `T1/T2/T3`, Equipamento `EQ_01..EQ_05` e Motivo `M02..M07`) + 3 Botões vinculados às macros |
+| **`Base_Planos_FCA`** | Repositório estruturado dos Planos de Ação (PDCA / FCA) | Importe os dados iniciais de `../dados_csv/fPlanos_Acao_FCA.csv` (`A1:O21`) |
+| **`Base_Rotinas_5S`** | Registro semanal de Auditoria 5S e Agenda de Gestão Diária (Reuniões de Turno, Diárias e Semanais) | Importe os dados iniciais de `../dados_csv/fRotinas_SGL_5S.csv` |
 
 ---
 
-## 2. Layout Rápido da Aba `Form_Controle`
+## 2. Layout da Aba `Form_Controle`
 
-Configure as células abaixo na aba `Form_Controle` para funcionar direto com o módulo [Modulo_Automacao_SGL_SIMEC.bas](./Modulo_Automacao_SGL_SIMEC.bas):
+Configure as células abaixo na aba `Form_Controle` para integração direta com o módulo [`Modulo_Automacao_SGL_Laminacao.bas`](./Modulo_Automacao_SGL_Laminacao.bas):
 
 | Célula Rótulo (`B`) | Célula Entrada (`C`) | Exemplo de Preenchimento |
 | :--- | :--- | :--- |
@@ -35,16 +33,16 @@ Configure as células abaixo na aba `Form_Controle` para funcionar direto com o 
 | `B13`: Investimento Estimado (R\$) | `C13` *(Número)* | `4500` |
 | `B14`: Ganho Estimado Mensal (R\$) | `C14` *(Número)* | `32000` |
 
-### Como importar o código VBA em 30 segundos:
-1. No Excel, pressione `ALT + F11` para abrir o Editor VBA.
-2. Clique em **Arquivo > Importar Arquivo...** e selecione `Modulo_Automacao_SGL_SIMEC.bas`.
-3. Na aba `Form_Controle`, insira **3 botões (Formas Retangulares)** nas cores SIMEC (`#26436C`) e clique com o botão direito > **Atribuir Macro**:
-   - **Botão 1:** `Registrar_Novo_Plano_FCA` *(Valida campos obrigatórios, gera código `FCA-021` automático e grava na tabela)*
-   - **Botão 2:** `Atualizar_Status_Planos_FCA` *(Varre prazos vencidos vs. datas de conclusão e conta quantos planos precisam ser cobrados na reunião diária)*
-   - **Botão 3:** `Exportar_Bases_Para_PowerBI` *(Converte as abas em `.csv` UTF-8 separado por `;` direto na pasta `dados_csv/` do Power BI!)*
+### Como importar o módulo VBA:
+1. No Excel, pressione `ALT + F11` para abrir o Editor do Visual Basic.
+2. Clique em **Arquivo > Importar Arquivo...** e selecione `Modulo_Automacao_SGL_Laminacao.bas`.
+3. Na aba `Form_Controle`, insira **3 botões** (`#26436C`) e clique com o botão direito > **Atribuir Macro**:
+   - **Botão 1:** `Registrar_Novo_Plano_FCA` *(Valida campos obrigatórios, gera código sequencial automático e grava na base)*
+   - **Botão 2:** `Atualizar_Status_Planos_FCA` *(Audita prazos vencidos vs. datas de conclusão e contabiliza pendências críticas)*
+   - **Botão 3:** `Exportar_Bases_Para_PowerBI` *(Exporta as bases em `.csv` UTF-8 separado por `;` diretamente para `dados_csv/`)*
 
 ---
 
-## 3. Como falar dessa automação na entrevista da SIMEC
+## 3. Papel Estratégico da Automação no Controle de Processos
 
-> *"Na rotina de laminação, os dados de máquina (produção, paradas, pirômetros) costumam vir do sistema industrial/MES ou banco de dados, mas a **governança SGL/SGI** — como auditoria 5S, presença nas reuniões de turno e acompanhamento de planos de ação (FCA) — muitas vezes nasce no Excel e sofre com erros de digitação ou arquivos espalhados. Por isso criei uma planilha padronizada com **validação em VBA** que bloqueia cadastros incompletos, audita prazos atrasados automaticamente e **exporta os relatórios limpos em CSV UTF-8 com 1 clique** direto para o diretório que alimenta o Power BI."*
+No ambiente industrial, dados de máquina (produção, paradas, sensores) costumam vir do MES/historiador, mas os **ritos de governança operacional** — auditorias 5S, presença em reuniões de passagem de turno e tratativas de planos de ação (FCA) — frequentemente nascem em planilhas descentralizadas sujeitas a inconsistências. A automação em VBA atua como **camada de integridade na entrada**, garantindo chaves válidas e exportação limpa em UTF-8 para atualização imediata do Power BI.
