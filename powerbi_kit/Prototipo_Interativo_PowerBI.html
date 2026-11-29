@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gabarito Power BI — Laminação Grupo SIMEC</title>
+  <style>
+    * { box-sizing: border-box; font-family: 'Segoe UI', system-ui, sans-serif; }
+    body { margin: 0; padding: 20px; background: #F4F3EF; color: #1E293B; }
+    .container { max-width: 1280px; margin: 0 auto; }
+    .header { background: #26436C; color: #FFFFFF; border-bottom: 4px solid #A8997A; border-radius: 10px; padding: 16px 22px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .badge { background: #A8997A; color: #1E293B; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 4px; text-transform: uppercase; }
+    .tabs { display: flex; gap: 8px; margin: 16px 0; }
+    .tab-btn { border: 1px solid #CBD5E1; background: #FFFFFF; color: #334155; padding: 9px 16px; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer; }
+    .tab-btn.active { background: #26436C; color: #FFFFFF; border-color: #26436C; }
+    .grid-kpi { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .card { background: #FFFFFF; border: 1px solid #E2DDD5; border-radius: 8px; padding: 14px 16px; box-shadow: 0 2px 6px rgba(15,23,42,0.04); }
+    .kpi-title { font-size: 12px; color: #64748B; font-weight: 600; }
+    .kpi-val { font-size: 24px; font-weight: 700; margin: 4px 0; color: #1E293B; }
+    .kpi-sub { font-size: 11px; font-weight: 600; }
+    .grid-2 { display: grid; grid-template-columns: 1.5fr 1fr; gap: 14px; margin-bottom: 16px; }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    th { text-align: left; color: #26436C; border-bottom: 2px solid #E2DDD5; padding: 8px; }
+    td { padding: 8px; border-bottom: 1px solid #F1F5F9; }
+    .bar-bg { background: #E2E8F0; height: 10px; border-radius: 5px; overflow: hidden; margin-top: 4px; }
+    .bar-fill { height: 100%; border-radius: 5px; }
+    .hidden { display: none; }
+    @media (max-width: 900px) { .grid-2 { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div>
+        <span class="badge">Grupo SIMEC • Pindamonhangaba, SP</span>
+        <h1 style="margin:6px 0 0;font-size:20px;">Torre de Gestão da Laminação — Performance (OEE) & Rotinas SGL/5S</h1>
+      </div>
+      <div style="font-size:12px;text-align:right;opacity:0.9;">
+        <div><strong>Período:</strong> Mai/2026 a Jan/2027</div>
+        <div><strong>Meta OEE:</strong> 75,0% | <strong>Meta Agenda SGL:</strong> 90,0%</div>
+      </div>
+    </div>
+
+    <div class="tabs">
+      <button class="tab-btn active" onclick="showTab(1, this)">Página 1 • Performance da Laminação</button>
+      <button class="tab-btn" onclick="showTab(2, this)">Página 2 • Paradas, Equipamentos & Bitolas</button>
+      <button class="tab-btn" onclick="showTab(3, this)">Página 3 • Governança SGL, Agenda & 5S</button>
+    </div>
+
+    <div id="p1">
+      <div class="grid-kpi">
+        <div class="card" style="border-left:4px solid #1E7E5A;"><div class="kpi-title">OEE Pós-Melhoria</div><div class="kpi-val">78,9%</div><div class="kpi-sub" style="color:#1E7E5A;">▲ +24,4 p.p. vs Baseline (54,5%)</div></div>
+        <div class="card" style="border-left:4px solid #26436C;"><div class="kpi-title">Aderência ao PCP (Pós)</div><div class="kpi-val">105,2%</div><div class="kpi-sub" style="color:#26436C;">82.548 t boas em 3 meses</div></div>
+        <div class="card" style="border-left:4px solid #3B627E;"><div class="kpi-title">Produtividade Efetiva</div><div class="kpi-val">60,8 t/h</div><div class="kpi-sub" style="color:#3B627E;">▲ +8,0 t/h vs Baseline (52,8 t/h)</div></div>
+        <div class="card" style="border-left:4px solid #A8997A;"><div class="kpi-title">Setup Troca de Bitola</div><div class="kpi-val">25,6 min</div><div class="kpi-sub" style="color:#1E7E5A;">▼ -55% via SMED (era 57,2 min)</div></div>
+        <div class="card" style="border-left:4px solid #1E7E5A;"><div class="kpi-title">Hard Saving Mensal</div><div class="kpi-val">R$ 1,40M</div><div class="kpi-sub" style="color:#1E7E5A;">Redução de Sucata/Cobble + HE</div></div>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0;color:#26436C;font-size:14px;">Resumo Comparativo por Turno / Gestor (Baseline ➔ Pós-Melhoria)</h3>
+        <table>
+          <thead><tr><th>Turno</th><th>Gestor</th><th>OEE Baseline</th><th>OEE Pós-Melhoria</th><th>Setup Médio (Pós)</th><th>Produtividade (Pós)</th><th>Agenda SGL (Pós)</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Turno A (Manhã)</strong></td><td>Carlos Mendes</td><td>61,3%</td><td style="color:#1E7E5A;font-weight:700;">80,7%</td><td>23,3 min</td><td>60,8 t/h</td><td>96,9%</td></tr>
+            <tr><td><strong>Turno B (Tarde)</strong></td><td>Fernanda Lima</td><td>57,1%</td><td style="color:#1E7E5A;font-weight:700;">78,9%</td><td>25,4 min</td><td>61,4 t/h</td><td>96,5%</td></tr>
+            <tr><td><strong>Turno C (Noite)</strong></td><td>Ricardo Souza</td><td style="color:#B91C1C;font-weight:700;">42,9%</td><td style="color:#1E7E5A;font-weight:700;">76,6%</td><td>28,5 min</td><td>60,0 t/h</td><td>94,4%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div id="p2" class="hidden">
+      <div class="grid-2">
+        <div class="card">
+          <h3 style="margin-top:0;color:#26436C;font-size:14px;">Pareto 80/20 de Paradas Não Planejadas (Acumulado Geral: 1.181,9 h)</h3>
+          <div style="margin-bottom:10px;"><div>1. Troca de Bitola / Cilindros (Setup) — <strong>498,7 h (42,2%)</strong></div><div class="bar-bg"><div class="bar-fill" style="width:85%;background:#26436C;"></div></div></div>
+          <div style="margin-bottom:10px;"><div>2. Cobble / Engaiolamento na Linha — <strong>219,7 h (60,8% acum.)</strong></div><div class="bar-bg"><div class="bar-fill" style="width:45%;background:#26436C;"></div></div></div>
+          <div style="margin-bottom:10px;"><div>3. Falha Mecânica (Gaiolas / Tesoura) — <strong>182,2 h (76,2% acum.)</strong></div><div class="bar-bg"><div class="bar-fill" style="width:37%;background:#26436C;"></div></div></div>
+          <div style="margin-bottom:10px;"><div>4. Falha Elétrica / Automação — <strong>107,5 h (85,3% acum.)</strong></div><div class="bar-bg"><div class="bar-fill" style="width:22%;background:#A8997A;"></div></div></div>
+          <div style="margin-bottom:10px;"><div>5. Atraso / Temp. Tarugo (Forno) — <strong>97,6 h (93,6% acum.)</strong></div><div class="bar-bg"><div class="bar-fill" style="width:19%;background:#A8997A;"></div></div></div>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0;color:#26436C;font-size:14px;">Horas Paradas por Equipamento (Base ➔ Pós)</h3>
+          <table>
+            <thead><tr><th>Equipamento</th><th>Baseline</th><th>Pós-Melhoria</th></tr></thead>
+            <tbody>
+              <tr><td>Trem Intermediário e Acabador</td><td>452,0 h</td><td style="color:#1E7E5A;font-weight:700;">100,3 h</td></tr>
+              <tr><td>Trem Desbastador</td><td>190,9 h</td><td style="color:#1E7E5A;font-weight:700;">44,9 h</td></tr>
+              <tr><td>Tesoura Rotativa e Thermex</td><td>113,8 h</td><td style="color:#1E7E5A;font-weight:700;">23,6 h</td></tr>
+              <tr><td>Forno de Reaquecimento</td><td>66,0 h</td><td style="color:#1E7E5A;font-weight:700;">22,9 h</td></tr>
+              <tr><td>Leito e Empacotamento</td><td>40,4 h</td><td style="color:#1E7E5A;font-weight:700;">7,2 h</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div id="p3" class="hidden">
+      <div class="card">
+        <h3 style="margin-top:0;color:#26436C;font-size:14px;">Planos de Ação SGL / SGI (FCA) Integrados via Planilha Excel + VBA</h3>
+        <table>
+          <thead><tr><th>Código</th><th>Gestor</th><th>Equipamento</th><th>Fato / Desvio</th><th>Ação Proposta</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>FCA-004</td><td>Ricardo Souza</td><td>Trem Acabador</td><td>Cobble elevado no Fio-Máquina 6,35mm</td><td>Gabarito óptico de alinhamento pós-setup</td><td style="color:#1E7E5A;font-weight:700;">Concluído no Prazo</td></tr>
+            <tr><td>FCA-007</td><td>Ricardo Souza</td><td>Trem Acabador</td><td>Dispersão de 32 min no setup T1 vs T3</td><td>Treinamento SMED + LUP no Turno C</td><td style="color:#1E7E5A;font-weight:700;">Concluído no Prazo</td></tr>
+            <tr><td>FCA-010</td><td>Ricardo Souza</td><td>Trem Desbastador</td><td>Baixa execução de reuniões de turno (53,6%)</td><td>Checklist automatizado Excel + VBA no SGL</td><td style="color:#1E7E5A;font-weight:700;">Concluído no Prazo</td></tr>
+            <tr><td>FCA-017</td><td>Ricardo Souza</td><td>Trem Acabador</td><td>Vibração acima do alerta no mancal Gaiola 14</td><td>Troca programada do mancal na preventiva</td><td style="color:#B91C1C;font-weight:700;">Atrasado</td></tr>
+            <tr><td>FCA-020</td><td>Ricardo Souza</td><td>Tesoura/Thermex</td><td>Revisão pendente do padrão de troca de facas</td><td>Reciclagem prática com 100% da turma C</td><td style="color:#B91C1C;font-weight:700;">Atrasado</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+  <script>
+    function showTab(n, el) {
+      [1,2,3].forEach(i => document.getElementById('p'+i).classList.toggle('hidden', i !== n));
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      el.classList.add('active');
+    }
+  </script>
+</body>
+</html>

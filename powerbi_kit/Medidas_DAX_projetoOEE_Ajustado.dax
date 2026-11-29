@@ -1,0 +1,270 @@
+// =========================================================================================
+// PACOTE COMPLETO DE MEDIDAS DAX — AJUSTADO PARA OS NOMES DO SEU ARQUIVO projetoOEE.pbix
+// =========================================================================================
+// TABELAS FATO USADAS NO SEU MODELO:
+// - fApontamentos  (produção, tempos, setup, sucata, horas extras)
+// - fParada        (paradas detalhadas por equipamento e motivo)
+// - fRotinas_SGL_5S(agenda dos gestores e auditoria 5S)
+// - fPlano_acao    (planos de ação FCA)
+// =========================================================================================
+
+
+// =========================================================================================
+// TABELA: _Medidas_OEE & EFICIÊNCIA DA LAMINAÇÃO
+// =========================================================================================
+
+Disponibilidade % = 
+DIVIDE(
+    SUM(fApontamentos[tempo_operando_min]),
+    SUM(fApontamentos[tempo_disponivel_min])
+)
+
+Performance % = 
+DIVIDE(
+    SUM(fApontamentos[tempo_producao_teorico_min]),
+    SUM(fApontamentos[tempo_operando_min])
+)
+
+Qualidade % (Rendimento Aprovado) = 
+DIVIDE(
+    SUM(fApontamentos[producao_boa_ton]),
+    SUM(fApontamentos[producao_bruta_ton])
+)
+
+OEE % = 
+[Disponibilidade %] * [Performance %] * [Qualidade % (Rendimento Aprovado)]
+
+Meta OEE % = 0.75
+
+Desvio Meta OEE (p.p.) = 
+[OEE %] - [Meta OEE %]
+
+OEE Baseline % = 
+CALCULATE(
+    [OEE %],
+    dCalendario[fase_projeto] = "1. Baseline"
+)
+
+OEE Pós-Melhoria % = 
+CALCULATE(
+    [OEE %],
+    dCalendario[fase_projeto] = "3. Pós-Melhoria"
+)
+
+Ganho OEE (p.p.) = 
+[OEE Pós-Melhoria %] - [OEE Baseline %]
+
+
+// =========================================================================================
+// TABELA: _Medidas_PRODUÇÃO (t), PRODUTIVIDADE (t/h) & ADERÊNCIA AO PCP
+// =========================================================================================
+
+Produção Boa (t) = 
+SUM(fApontamentos[producao_boa_ton])
+
+Produção Bruta (t) = 
+SUM(fApontamentos[producao_bruta_ton])
+
+Meta PCP (t) = 
+SUM(fApontamentos[meta_pcp_ton])
+
+Aderência ao PCP % = 
+DIVIDE(
+    [Produção Boa (t)],
+    [Meta PCP (t)]
+)
+
+Produtividade Efetiva (t/h) = 
+VAR HorasOperando = DIVIDE(SUM(fApontamentos[tempo_operando_min]), 60)
+RETURN
+DIVIDE([Produção Boa (t)], HorasOperando)
+
+Setup Médio Troca de Bitola (min) = 
+AVERAGE(fApontamentos[tempo_setup_min])
+
+Sucata e Cobble (t) = 
+SUM(fApontamentos[sucata_refugo_ton])
+
+Índice de Sucata % = 
+DIVIDE(
+    [Sucata e Cobble (t)],
+    [Produção Bruta (t)]
+)
+
+Meta Índice de Sucata % = 0.02
+
+
+// =========================================================================================
+// TABELA: _Medidas_IMPACTO FINANCEIRO & HARD SAVINGS (R$)
+// =========================================================================================
+
+Custo Sucata e Refugo (R$) = 
+SUMX(
+    fApontamentos,
+    fApontamentos[sucata_refugo_ton] * RELATED(dProdutos[custo_ton_refugo_brl])
+)
+
+Horas Extras (h) = 
+DIVIDE(
+    SUM(fApontamentos[horas_extras_min]),
+    60
+)
+
+Custo Horas Extras (R$) = 
+SUMX(
+    fApontamentos,
+    DIVIDE(fApontamentos[horas_extras_min], 60) * RELATED(dTurnosGestores[custo_hora_extra_brl])
+)
+
+Custo Total Perdas Operacionais (R$) = 
+[Custo Sucata e Refugo (R$)] + [Custo Horas Extras (R$)]
+
+Perda Mensal Média Baseline (R$) = 
+VAR MesesBaseline = CALCULATE(DISTINCTCOUNT(dCalendario[ano_mes]), dCalendario[fase_projeto] = "1. Baseline")
+VAR CustoBase = CALCULATE([Custo Total Perdas Operacionais (R$)], dCalendario[fase_projeto] = "1. Baseline")
+RETURN
+DIVIDE(CustoBase, MesesBaseline)
+
+Perda Mensal Média Pós-Melhoria (R$) = 
+VAR MesesPos = CALCULATE(DISTINCTCOUNT(dCalendario[ano_mes]), dCalendario[fase_projeto] = "3. Pós-Melhoria")
+VAR CustoPos = CALCULATE([Custo Total Perdas Operacionais (R$)], dCalendario[fase_projeto] = "3. Pós-Melhoria")
+RETURN
+DIVIDE(CustoPos, MesesPos)
+
+Saving Mensal Recorrente (R$) = 
+[Perda Mensal Média Baseline (R$)] - [Perda Mensal Média Pós-Melhoria (R$)]
+
+
+// =========================================================================================
+// TABELA: _Medidas_PARADAS POR EQUIPAMENTO & PARETO 80/20
+// =========================================================================================
+
+Paradas Totais (h) = 
+DIVIDE(SUM(fParada[duracao_min]), 60)
+
+Paradas Não Planejadas (h) = 
+DIVIDE(
+    CALCULATE(
+        SUM(fParada[duracao_min]),
+        dMotivosParada[eh_planejada] = "Não"
+    ),
+    60
+)
+
+Paradas por Cobble / Engaiolamento (h) = 
+DIVIDE(
+    CALCULATE(
+        SUM(fParada[duracao_min]),
+        dMotivosParada[id_motivo] = "M03"
+    ),
+    60
+)
+
+Pareto Paradas % Acumulado = 
+VAR HorasMotivoAtual = [Paradas Não Planejadas (h)]
+VAR TotalHorasSelecionadas = 
+    CALCULATE(
+        [Paradas Não Planejadas (h)],
+        ALLSELECTED(dMotivosParada[motivo_parada])
+    )
+VAR HorasAcumuladas = 
+    SUMX(
+        FILTER(
+            ALLSELECTED(dMotivosParada[motivo_parada]),
+            [Paradas Não Planejadas (h)] >= HorasMotivoAtual
+        ),
+        [Paradas Não Planejadas (h)]
+    )
+RETURN
+DIVIDE(HorasAcumuladas, TotalHorasSelecionadas)
+
+
+// =========================================================================================
+// TABELA: _Medidas_GOVERNANÇA SGL / SGI — AGENDA DOS GESTORES, 5S & PLANOS DE AÇÃO (FCA)
+// =========================================================================================
+
+Reuniões SGL Previstas = 
+SUM(fRotinas_SGL_5S[reunioes_turno_previstas]) +
+SUM(fRotinas_SGL_5S[reunioes_diarias_previstas]) +
+SUM(fRotinas_SGL_5S[reunioes_semanais_previstas])
+
+Reuniões SGL Realizadas = 
+SUM(fRotinas_SGL_5S[reunioes_turno_realizadas]) +
+SUM(fRotinas_SGL_5S[reunioes_diarias_realizadas]) +
+SUM(fRotinas_SGL_5S[reunioes_semanais_realizadas])
+
+Aderência Agenda dos Gestores % = 
+DIVIDE([Reuniões SGL Realizadas], [Reuniões SGL Previstas])
+
+Aderência Passagem de Turno % = 
+DIVIDE(
+    SUM(fRotinas_SGL_5S[reunioes_turno_realizadas]),
+    SUM(fRotinas_SGL_5S[reunioes_turno_previstas])
+)
+
+Aderência Reunião Diária % = 
+DIVIDE(
+    SUM(fRotinas_SGL_5S[reunioes_diarias_realizadas]),
+    SUM(fRotinas_SGL_5S[reunioes_diarias_previstas])
+)
+
+Meta Aderência Agenda % = 0.90
+
+Nota Auditoria 5S = 
+AVERAGE(fRotinas_SGL_5S[nota_5s_geral])
+
+Meta 5S = 85.0
+
+Desvios 5S em Aberto = 
+SUM(fRotinas_SGL_5S[desvios_5s_abertos])
+
+Total Planos FCA = 
+COUNTROWS(fPlano_acao)
+
+Planos FCA Atrasados = 
+CALCULATE(
+    COUNTROWS(fPlano_acao),
+    fPlano_acao[status_acao] = "Atrasado"
+)
+
+Planos FCA Concluídos no Prazo % = 
+VAR ConcluidosPrazo = 
+    CALCULATE(
+        COUNTROWS(fPlano_acao),
+        fPlano_acao[status_acao] = "Concluído no Prazo"
+    )
+VAR TotalAvaliavel = 
+    CALCULATE(
+        COUNTROWS(fPlano_acao),
+        fPlano_acao[status_acao] IN {"Concluído no Prazo", "Concluído com Atraso", "Atrasado"}
+    )
+RETURN
+DIVIDE(ConcluidosPrazo, TotalAvaliavel)
+
+Ganho Estimado Carteira FCA (R$/mês) = 
+SUM(fPlano_acao[ganho_estimado_mes_brl])
+
+
+// =========================================================================================
+// TABELA: _Medidas_VISUAL SVG PARA MATRIZ (Classificar Categoria de Dados = "URL da Imagem")
+// =========================================================================================
+
+SVG Termômetro OEE vs Meta = 
+VAR ValorOEE = MIN(1, MAX(0, [OEE %]))
+VAR Meta = [Meta OEE %]
+VAR LarguraBarra = INT(ValorOEE * 130)
+VAR PosMeta = INT(Meta * 130)
+VAR CorBarra = IF(ValorOEE >= Meta, "%231E7E5A", "%2326436C")
+VAR TextoPct = SUBSTITUTE(FORMAT(ValorOEE, "0.0%"), "%", "%25")
+RETURN
+IF(
+    ISBLANK([OEE %]),
+    BLANK(),
+    "data:image/svg+xml;utf8," &
+    "<svg xmlns='http://www.w3.org/2000/svg' width='185' height='24' viewBox='0 0 185 24'>" &
+      "<rect x='0' y='6' width='130' height='12' rx='4' fill='%23E2E8F0'/>" &
+      "<rect x='0' y='6' width='" & LarguraBarra & "' height='12' rx='4' fill='" & CorBarra & "'/>" &
+      "<line x1='" & PosMeta & "' y1='2' x2='" & PosMeta & "' y2='22' stroke='%23B91C1C' stroke-width='2'/>" &
+      "<text x='137' y='16' font-family='Segoe UI, sans-serif' font-size='11' font-weight='700' fill='%231E293B'>" & TextoPct & "</text>" &
+    "</svg>"
+)
