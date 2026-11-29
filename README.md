@@ -2,10 +2,10 @@
 
 ![Banner Hero - Torre de Gestão da Laminação](./docs/imagens/banner_hero.svg)
 
-[![Power BI](https://img.shields.io/badge/Power%20BI-Star%20Schema%20%2B%20DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](./projetoOEE_SIMEC_Completo.pbix)
-[![Excel VBA](https://img.shields.io/badge/Excel%20%2B%20VBA-Automa%C3%A7%C3%A3o%20SGL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](./excel_vba/Modulo_Automacao_SGL_SIMEC.bas)
+[![Power BI](https://img.shields.io/badge/Power%20BI-Star%20Schema%20%2B%20DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](./projetoOEE_Laminacao_Completo.pbix)
+[![Excel VBA](https://img.shields.io/badge/Excel%20%2B%20VBA-Automa%C3%A7%C3%A3o%20SGL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](./excel_vba/Modulo_Automacao_SGL_Laminacao.bas)
 [![Siderurgia](https://img.shields.io/badge/Dom%C3%ADnio-Lamina%C3%A7%C3%A3o%20de%20A%C3%A7os%20Longos-26436C?style=for-the-badge)](./dados_csv)
-[![Metodologia](https://img.shields.io/badge/Gest%C3%A3o-SGL%20%7C%20SGI%20%7C%205S%20%7C%20SMED-A8997A?style=for-the-badge&logoColor=black)](./Relatorio_Funcionalidades_e_Treinamento_SIMEC.md)
+[![Metodologia](https://img.shields.io/badge/Gest%C3%A3o-SGL%20%7C%20SGI%20%7C%205S%20%7C%20SMED-A8997A?style=for-the-badge&logoColor=black)](./Documentacao_Tecnica_e_Funcionalidades.md)
 
 </div>
 
@@ -115,7 +115,7 @@ flowchart TD
 - **Iteradores Financeiros (`SUMX` + `RELATED`):** Cálculo exato do custo de sucata por tonelada de cada liga/bitola e do custo de hora extra diferenciado para adicional noturno, sem criar colunas calculadas desnecessárias na memória (*VertiPaq*).
 - **Pareto Dinâmico (`ALLSELECTED`):** Recalcula a curva acumulada 80/20 em tempo real ao filtrar qualquer turno, fase ou equipamento.
 
-### 2. Integração Automatizada em VBA ([`Modulo_Automacao_SGL_SIMEC.bas`](./excel_vba/Modulo_Automacao_SGL_SIMEC.bas))
+### 2. Integração Automatizada em VBA ([`Modulo_Automacao_SGL_Laminacao.bas`](./excel_vba/Modulo_Automacao_SGL_Laminacao.bas))
 - **`Registrar_Novo_Plano_FCA`:** Valida campos obrigatórios antes de gravar novos desvios na planilha de controle interno.
 - **`Atualizar_Status_Planos_FCA`:** Audita automaticamente os prazos frente à data do sistema, classificando itens como *Concluído no Prazo*, *Concluído com Atraso*, *Em Andamento* ou *Atrasado*.
 - **`Exportar_Bases_Para_PowerBI`:** Utiliza `ADODB.Stream` para exportar relatórios limpos em **`UTF-8`** delimitados por `;` direto para a pasta conectada ao Power Query, preservando acentuação e eliminando retrabalho manual.
@@ -125,7 +125,8 @@ flowchart TD
 ## Estrutura do Repositório
 
 ```text
-├── projetoOEE_SIMEC_Completo.pbix              # Arquivo Power BI completo (3 páginas, 35 visuais)
+├── projetoOEE_Laminacao_Completo.pbix          # Arquivo Power BI completo (3 páginas, 35 visuais)
+├── Documentacao_Tecnica_e_Funcionalidades.md   # Arquitetura funcional e guia de indicadores
 ├── dados_csv/                                  # 9 tabelas CSV UTF-8 do modelo Star Schema
 │   ├── dCalendario.csv
 │   ├── dProdutos.csv
@@ -137,14 +138,15 @@ flowchart TD
 │   ├── fRotinas_SGL_5S.csv
 │   └── fPlanos_Acao_FCA.csv
 ├── excel_vba/                                  # Automação de controles internos SGL/5S/FCA
-│   ├── Modulo_Automacao_SGL_SIMEC.bas
+│   ├── Modulo_Automacao_SGL_Laminacao.bas
 │   └── Guia_Planilha_Excel_VBA.md
 ├── powerbi_kit/                                # Assets visuais, tema JSON, DAX e protótipo HTML
-│   ├── Tema_SIMEC_Laminacao.json
+│   ├── Tema_Gestao_Laminacao.json
+│   ├── Medidas_DAX_Laminacao.dax
 │   ├── Medidas_DAX_projetoOEE_Ajustado.dax
 │   ├── Prototipo_Interativo_PowerBI.html
 │   └── fundos_svg/
-└── docs/imagens/                               # Previews vetoriais das telas para documentação
+└── docs/imagens/                               # Previews vetoriais e card de apresentação
 ```
 
 ---
@@ -153,9 +155,9 @@ flowchart TD
 
 1. Clone este repositório:
    ```bash
-   git clone https://github.com/SEU-USUARIO/gestao_laminacao_powerbi.git
+   git clone https://github.com/analista-AndersonSoares/gestao_laminacao_powerbi.git
    ```
-2. Abra o arquivo **`projetoOEE_SIMEC_Completo.pbix`** no **Power BI Desktop** *(para explorar sem Power BI instalado, abra `powerbi_kit/Prototipo_Interativo_PowerBI.html` direto no navegador)*.
+2. Abra o arquivo **`projetoOEE_Laminacao_Completo.pbix`** no **Power BI Desktop** *(para explorar sem Power BI instalado, abra `powerbi_kit/Prototipo_Interativo_PowerBI.html` direto no navegador)*.
 3. Caso mova a pasta de lugar no computador e queira atualizar os dados no Power Query, vá em *Transformar dados > Configurações da fonte de dados* e aponte para a pasta local `dados_csv/`.
 4. Para testar a automação **Excel + VBA**, siga as instruções em [`excel_vba/Guia_Planilha_Excel_VBA.md`](./excel_vba/Guia_Planilha_Excel_VBA.md).
 
