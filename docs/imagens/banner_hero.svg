@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1B3150"/>
+      <stop offset="55%" stop-color="#26436C"/>
+      <stop offset="100%" stop-color="#3B627E"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect x="0" y="310" width="1200" height="10" fill="#A8997A"/>
+
+  <!-- Subtle Grid Accent -->
+  <circle cx="1080" cy="70" r="180" fill="#FFFFFF" fill-opacity="0.03"/>
+  <circle cx="1120" cy="250" r="140" fill="#A8997A" fill-opacity="0.08"/>
+
+  <!-- Top Pill -->
+  <rect x="48" y="38" width="380" height="28" rx="6" fill="#A8997A"/>
+  <text x="62" y="57" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#1E293B" letter-spacing="0.5">PORTFÓLIO DE DADOS &amp; GESTÃO INDUSTRIAL • SIDERURGIA</text>
+
+  <!-- Main Title -->
+  <text x="48" y="114" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF">Torre de Gestão da Laminação (OEE, PCP &amp; Rotinas SGL)</text>
+  <text x="48" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#CBD5E1">Ecossistema integrado em Power BI (Star Schema + DAX) e Excel + VBA para controle operacional de aços longos</text>
+
+  <!-- Highlight Metric Pills -->
+  <g transform="translate(48, 190)">
+    <rect x="0" y="0" width="245" height="84" rx="10" fill="#15263F" stroke="#A8997A" stroke-width="1.5"/>
+    <text x="20" y="30" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#A8997A">EVOLUÇÃO DO OEE GLOBAL</text>
+    <text x="20" y="64" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">54,5% → 78,9%</text>
+
+    <rect x="265" y="0" width="245" height="84" rx="10" fill="#15263F" stroke="#3B627E" stroke-width="1.5"/>
+    <text x="285" y="30" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#94A3B8">REDUÇÃO DE SETUP (SMED)</text>
+    <text x="285" y="64" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">-55% (25,6 min)</text>
+
+    <rect x="530" y="0" width="265" height="84" rx="10" fill="#15263F" stroke="#3B627E" stroke-width="1.5"/>
+    <text x="550" y="30" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#94A3B8">HARD SAVING RECORRENTE</text>
+    <text x="550" y="64" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#34D399">R$ 1,40M / mês</text>
+
+    <rect x="815" y="0" width="285" height="84" rx="10" fill="#15263F" stroke="#3B627E" stroke-width="1.5"/>
+    <text x="835" y="30" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#94A3B8">GOVERNANÇA SGL &amp; 5S</text>
+    <text x="835" y="64" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">96,0% Agenda | 89,6</text>
+  </g>
+</svg>
